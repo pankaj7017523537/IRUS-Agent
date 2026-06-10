@@ -1,0 +1,9 @@
+.env
+credentials.json
+__pycache__/
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+.vscode/
+*.pyc
+agent_backup.json
